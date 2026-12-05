@@ -1,24 +1,35 @@
 def is_equal(a, b):
+    return a==b
     # Check if a is equal to b.
     pass
 
 
 def is_greater(a, b):
+    return a > b
     # Check if a is greater than b.
     pass
 
 
 def is_less(a, b):
+    return a < b
     # Check if a is less than b.
     pass
 
 
 def is_between(value, lower, upper):
+    if lower <= value <= upper:
+        return "between"
     # Check if value is between lower and upper, including both ends.
     pass
 
 
 def compare(a, b):
+    if a < b:
+        return "less"
+    elif a == b:
+        return "equal"
+    elif a > b:
+        return "greater"
     # Return whether a is less than, equal to, or greater than b.
     pass
 
