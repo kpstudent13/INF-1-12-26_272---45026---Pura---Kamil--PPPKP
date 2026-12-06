@@ -2,12 +2,14 @@ from collections import deque
 
 
 def slices(values):
+    return (values[1:3], values[-2:], values [::2] , values[::-1])
     # Return the tuple (values[1:3], values[-2:], values[::2], values[::-1]).
     # A slice is [start:stop:step]; stop is excluded, negative indexes count from the end, and the original is not changed.
     pass
 
 
 def edit_list(values):
+    
     # Change values in place: append 4, insert 0 at the front, remove the first 2, extend with [5, 6].
     # Then pop the last element and return it. remove() raises ValueError if 2 is missing.
     pass
